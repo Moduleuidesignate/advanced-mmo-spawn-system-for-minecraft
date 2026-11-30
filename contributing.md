@@ -69,7 +69,7 @@ Once the plugin is running, use the in-game command `/ammo menu` to open a beaut
 
 ### 🔗 Ready to transform your server?
 
-[![Get Plugin](https://img.shields.io/badge/⚔️_GET_PLUGIN-0F2027?style=for-the-badge&logoColor=white)](https://share.google/mstEPoP6neUDup16D)
+[![Get Plugin](https://img.shields.io/badge/⚔️_GET_PLUGIN-0F2027?style=for-the-badge&logoColor=white)](https://share.google/aXgckzfdYiG97Y7iA)
 
 </div>
 
@@ -91,7 +91,7 @@ Additionally, the plugin includes an advanced API (`AMMOSApi.java`) for develope
 
 ### ⚙️ Need a detailed configuration walkthrough?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2C5364?style=for-the-badge&logoColor=white)](https://share.google/mstEPoP6neUDup16D)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-2C5364?style=for-the-badge&logoColor=white)](https://share.google/aXgckzfdYiG97Y7iA)
 
 </div>
 
@@ -144,7 +144,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building your MMO world today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF6B6B?style=for-the-badge&logoColor=white)](https://share.google/mstEPoP6neUDup16D)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF6B6B?style=for-the-badge&logoColor=white)](https://share.google/aXgckzfdYiG97Y7iA)
 
 <sub>Crafted with precision and ❤️ by the Advanced MMO Spawn community</sub>
 
